@@ -5,10 +5,5 @@
     "authors": [
         "wasd_"
     ],
-    "dependencies": [
-        {
-            "id": "naudio"
-        }
-    ],
-    "description": "WARNING: REQUIRES NAudio!!! || Audio support for mods. Features sound effects and music (no ambiance yet)."
+    "description": "Audio support for mods. Features sound effects and music (no ambiance yet)."
 }
