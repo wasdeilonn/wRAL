@@ -1,0 +1,14 @@
+{
+    "id": "wral",
+    "name": "wRAL: wasd_'s Rickety Audio Library",
+    "version": "1.2",
+    "authors": [
+        "wasd_"
+    ],
+    "dependencies": [
+        {
+            "id": "naudio"
+        }
+    ],
+    "description": "WARNING: REQUIRES NAudio!!! || Audio support for mods. Features sound effects and music (no ambiance yet)."
+}
